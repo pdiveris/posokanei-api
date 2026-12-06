@@ -1,0 +1,26 @@
+info:
+  name: Ballantines with History - ALL countries
+  type: http
+  seq: 11
+
+http:
+  method: GET
+  url: https://api.posokanei.gov.gr/products/0cbafe2ca0a845698d293ac0684a9039?include_history=true&countries=GR&include_tax=true
+  params:
+    - name: include_history
+      value: "true"
+      type: query
+    - name: countries
+      value: GR
+      type: query
+    - name: include_tax
+      value: "true"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

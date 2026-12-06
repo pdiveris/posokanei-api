@@ -1,0 +1,20 @@
+info:
+  name: Categories - Page Size 12 copy
+  type: http
+  seq: 13
+
+http:
+  method: GET
+  url: https://api.posokanei.gov.gr/category?category_id=7f677200338b447cb4d469622588b749
+  params:
+    - name: category_id
+      value: 7f677200338b447cb4d469622588b749
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

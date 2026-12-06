@@ -1,0 +1,22 @@
+info:
+  name: Products - Search Πορτοκάλι
+  type: http
+  seq: 14
+
+http:
+  method: POST
+  url: https://api.posokanei.gov.gr/products/search
+  body:
+    type: json
+    data: |-
+      {
+        "title": "Πορτοκάλι"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

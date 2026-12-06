@@ -1,0 +1,35 @@
+info:
+  name: Products - Ξύδι
+  type: http
+  seq: 6
+
+http:
+  method: GET
+  url: https://api.posokanei.gov.gr/products?page=1&page_size=36&sort_by=unit_price&sort_order=asc&category=6adcb51c-615f-4bfb-8e78-b3aa89cd73a7&countries=GR
+  params:
+    - name: page
+      value: "1"
+      type: query
+    - name: page_size
+      value: "36"
+      type: query
+    - name: sort_by
+      value: unit_price
+      type: query
+    - name: sort_order
+      value: asc
+      type: query
+    - name: category
+      value: 6adcb51c-615f-4bfb-8e78-b3aa89cd73a7
+      type: query
+    - name: countries
+      value: GR
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

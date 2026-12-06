@@ -1,0 +1,16 @@
+info:
+  name: Get logo - Sklavenitis - GR
+  type: http
+  seq: 10
+
+http:
+  method: GET
+  url: https://api.posokanei.gov.gr/images/retailer/sklavenitis
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
